@@ -1,0 +1,7 @@
+<svg width="125" height="125" viewBox="0 0 125 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="62.5" cy="62.5" r="62.5" fill="#5747B4"/>
+<mask id="stroke0_331_4849" fill="white">
+<path d="M99 63C99 83.4345 82.2107 100 61.5 100C40.7893 100 24 83.4345 24 63C24 42.5655 40.7893 26 61.5 26C82.2107 26 99 42.5655 99 63Z"/>
+</mask>
+<ellipse cx="61.5" cy="63" rx="37.5" ry="37" stroke-width="6" stroke="#D4C449" mask="url(#stroke0_331_4849)"/>
+</svg>
